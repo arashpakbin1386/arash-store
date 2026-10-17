@@ -1,0 +1,15 @@
+{
+  "name": "arash-pakbin1",
+  "version": "1.0.0",
+  "description": "this is test",
+  "keywords": [
+    "test"
+  ],
+  "license": "ISC",
+  "author": "arashpakbin",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  }
+}
